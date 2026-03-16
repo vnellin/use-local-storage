@@ -1,0 +1,37 @@
+{
+  "name": "use-local-storage-custom-hook", 
+  "version": "1.0.0", 
+  "description": "A React hook to sync state with localStorage and listen to changes across tabs",
+  "main": "dist/index.js", 
+  "exports": { 
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [ 
+    "dist"
+  ],
+  "scripts": {
+    "build": "babel src --out-dir dist", 
+    "prepublishOnly": "npm run build" 
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "localstorage",
+    "state-management"
+  ],
+  "author": "Your Name",
+  "license": "MIT", 
+  "peerDependencies": { 
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.0.0",
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "@babel/preset-react": "^7.0.0"
+  }
+}
